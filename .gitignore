@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Maven/Gradle/Build
+**/target/
+**/build/
+
+# OS Files
+.DS_Store
+Thumbs.db
